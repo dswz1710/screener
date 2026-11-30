@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 30 November 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-11-30T13:49:01.485501+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-11-30T14:30:48.689693+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **26150.55** · Change **2.12%** · RSI **71.3** · EMA20 **25049.71** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 89.23 | -6.51% | Oil/inflation risk |
+| Brent crude | 89.37 | -6.36% | Oil/inflation risk |
 | USD/INR | 92.32 | -0.14% | Rupee pressure |
 | India VIX | 16.16 | -2.39% | Volatility gauge |
 | Nifty Bank | 64787.15 | 2.77% | Banking breadth |
-| S&P 500 | 7297.49 | 1.60% | Global risk cue |
-| Nasdaq | 24129.50 | 2.31% | Global tech cue |
+| S&P 500 | 7341.74 | 0.61% | Global risk cue |
+| Nasdaq | 24315.87 | 0.77% | Global tech cue |
 
 ### 📰 Fresh market headlines
 
@@ -199,10 +199,7 @@ Nifty **26150.55** · Change **2.12%** · RSI **71.3** · EMA20 **25049.71** · 
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Regime: SELECTIVE → RISK-ON
-- Nifty: 25884.5 → 26150.55
-- RSI: 72.3 → 71.3
-- ULTRACEMCO: BUY-ON-DIPS → BUY WATCH
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
