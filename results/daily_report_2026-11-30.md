@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 30 November 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-11-30T14:30:48.689693+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-11-30T15:59:18.297254+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **26150.55** · Change **2.12%** · RSI **71.3** · EMA20 **25049.71** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 89.37 | -6.36% | Oil/inflation risk |
-| USD/INR | 92.32 | -0.14% | Rupee pressure |
+| Brent crude | 89.33 | -6.40% | Oil/inflation risk |
+| USD/INR | 92.29 | -0.17% | Rupee pressure |
 | India VIX | 16.16 | -2.39% | Volatility gauge |
 | Nifty Bank | 64787.15 | 2.77% | Banking breadth |
-| S&P 500 | 7341.74 | 0.61% | Global risk cue |
-| Nasdaq | 24315.87 | 0.77% | Global tech cue |
+| S&P 500 | 7331.63 | 0.47% | Global risk cue |
+| Nasdaq | 24363.96 | 0.97% | Global tech cue |
 
 ### 📰 Fresh market headlines
 
