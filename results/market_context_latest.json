@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T17:17:49.881433+00:00",
+  "generated_at": "2026-11-30T19:46:45.905366+00:00",
   "quotes": {
     "Brent crude": {
-      "value": 88.9000015258789,
-      "change_pct": -6.8524735417336835,
+      "value": 88.12000274658203,
+      "change_pct": -7.669739634927408,
       "asof": "2026-11-30T05:00:00+00:00"
     },
     "USD/INR": {
@@ -12,47 +12,26 @@
       "asof": "2026-11-30T16:13:34+00:00"
     },
     "India VIX": {
-      "value": 16.155000686645508,
-      "change_pct": -2.386698299843515,
+      "value": 16.549999237060547,
+      "change_pct": -1.7220956823018607,
       "asof": "2026-11-30T03:45:00+00:00"
     },
     "Nifty Bank": {
-      "value": 64787.1484375,
-      "change_pct": 2.770027146315601,
+      "value": 63040.8984375,
+      "change_pct": -0.7781537785619519,
       "asof": "2026-11-30T03:45:00+00:00"
     },
     "S&P 500": {
-      "value": 7345.77978515625,
-      "change_pct": 0.6617282001116109,
+      "value": 7344.22021484375,
+      "change_pct": 0.6403568756916833,
       "asof": "2026-11-30T14:30:00+00:00"
     },
     "Nasdaq": {
-      "value": 24445.517578125,
-      "change_pct": 1.3096731309185872,
+      "value": 24422.15625,
+      "change_pct": 1.2128566692223286,
       "asof": "2026-11-30T14:30:00+00:00"
     }
   },
-  "headlines": [
-    {
-      "source": "Moneycontrol",
-      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
-      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html"
-    },
-    {
-      "source": "Moneycontrol",
-      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html"
-    },
-    {
-      "source": "Moneycontrol",
-      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
-      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html"
-    },
-    {
-      "source": "Moneycontrol",
-      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html"
-    }
-  ],
+  "headlines": [],
   "notes": []
 }
