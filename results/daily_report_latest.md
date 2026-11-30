@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 30 November 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-11-30T19:46:26.627354+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-11-30T21:38:09.057251+00:00
 
 ### Market regime: **SELECTIVE**
 
@@ -16,12 +16,12 @@ Nifty **25607.20** · Change **-1.07%** · RSI **66.0** · EMA20 **24933.84** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.12 | -7.67% | Oil/inflation risk |
+| Brent crude | 88.11 | -7.68% | Oil/inflation risk |
 | USD/INR | 92.29 | -0.17% | Rupee pressure |
 | India VIX | 16.55 | -1.72% | Volatility gauge |
 | Nifty Bank | 63040.90 | -0.78% | Banking breadth |
-| S&P 500 | 7344.22 | 0.64% | Global risk cue |
-| Nasdaq | 24422.16 | 1.21% | Global tech cue |
+| S&P 500 | 7344.73 | 0.65% | Global risk cue |
+| Nasdaq | 24479.21 | 1.45% | Global tech cue |
 
 # 🎯 Trading opportunities
 
@@ -192,9 +192,7 @@ Nifty **25607.20** · Change **-1.07%** · RSI **66.0** · EMA20 **24933.84** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Regime: RISK-ON → SELECTIVE
-- Nifty: 26150.55 → 25607.2
-- RSI: 71.3 → 66.0
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
