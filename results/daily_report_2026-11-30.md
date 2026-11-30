@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 30 November 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-11-30T22:51:33.525222+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-11-30T23:23:43.537567+00:00
 
 ### Market regime: **SELECTIVE**
 
