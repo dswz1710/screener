@@ -1,12 +1,12 @@
 ## 🇮🇳 Market Pulse — 2 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-02T07:11:24.492639+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-02T07:58:49.549590+00:00
 
 ### Market regime: **RISK-ON**
 
-Nifty **25605.35** · Change **-1.11%** · RSI **60.7** · EMA20 **25175.32** · EMA50 **24394.03** · EMA200 **24260.78**.
+Nifty **25630.05** · Change **-1.02%** · RSI **61.1** · EMA20 **25177.67** · EMA50 **24395.00** · EMA200 **24261.02**.
 
-**Support:** 24394.03 · **Major support:** 24260.78 · **Recovery:** 25175.32.
+**Support:** 24395.00 · **Major support:** 24261.02 · **Recovery:** 25177.67.
 
 ### Market verdict
 🟩 Trend is supportive; still require price/volume confirmation.
@@ -16,10 +16,10 @@ Nifty **25605.35** · Change **-1.11%** · RSI **60.7** · EMA20 **25175.32** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 92.92 | -1.97% | Oil/inflation risk |
-| USD/INR | 92.97 | 0.76% | Rupee pressure |
-| India VIX | 16.25 | 3.06% | Volatility gauge |
-| Nifty Bank | 63453.80 | -1.11% | Banking breadth |
+| Brent crude | 92.97 | -1.92% | Oil/inflation risk |
+| USD/INR | 93.12 | 0.92% | Rupee pressure |
+| India VIX | 16.10 | 2.12% | Volatility gauge |
+| Nifty Bank | 63548.95 | -0.96% | Banking breadth |
 | S&P 500 | 7404.20 | 0.81% | Global risk cue |
 | Nasdaq | 24800.05 | 1.31% | Global tech cue |
 
@@ -36,59 +36,59 @@ Nifty **25605.35** · Change **-1.11%** · RSI **60.7** · EMA20 **25175.32** ·
 
 | # | Stock | Score | View | Trend | RSI | 1D | 20D | 60D | Trigger | SL | T1 | T2 | R/R |
 |---:|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | **HAL** | **84.2** | **BUY WATCH** | STRONG BULLISH | 74.3 | 1.20% | 12.8% | 14.5% | 5488.00 | 5237.55 | 5988.90 | 6239.35 | 3.0 |
-| 2 | **MARUTI** | **82.6** | **BUY WATCH** | STRONG BULLISH | 60.6 | -2.37% | 18.9% | 4.6% | 13518.00 | 13806.35 | 12941.29 | 12652.94 | 3.0 |
-| 3 | **ITC** | **80.3** | **BUY WATCH** | STRONG BULLISH | 63.2 | -1.70% | 13.7% | 13.8% | 302.40 | 307.75 | 291.70 | 286.35 | 3.0 |
-| 4 | **INFY** | **78.8** | **BUY WATCH** | BULLISH | 51.9 | -2.51% | -1.2% | 0.6% | 1145.30 | 1170.26 | 1095.38 | 1070.42 | 3.0 |
-| 5 | **ICICIBANK** | **78.1** | **BUY WATCH** | STRONG BULLISH | 63.4 | -0.04% | 18.6% | 15.3% | — | — | — | — | — |
-| 6 | **KOTAKBANK** | **78.1** | **BUY WATCH** | STRONG BULLISH | 67.7 | -0.72% | 12.6% | 21.8% | — | — | — | — | — |
-| 7 | **RELIANCE** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 56.5 | -1.45% | 3.8% | 2.8% | — | — | — | — | — |
-| 8 | **TCS** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 55.0 | -3.90% | 0.8% | 7.4% | — | — | — | — | — |
-| 9 | **HDFCBANK** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 64.9 | -1.81% | 21.8% | 21.6% | — | — | — | — | — |
-| 10 | **SBIN** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 61.0 | -0.76% | 14.2% | 10.4% | — | — | — | — | — |
-| 11 | **AXISBANK** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 61.9 | 0.67% | 15.1% | 11.3% | — | — | — | — | — |
-| 12 | **LT** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 56.0 | -0.30% | 4.6% | 3.5% | — | — | — | — | — |
-| 13 | **BAJFINANCE** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 54.0 | -0.41% | 12.7% | 2.4% | — | — | — | — | — |
-| 14 | **ULTRACEMCO** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 54.8 | -1.78% | 8.7% | 8.7% | — | — | — | — | — |
-| 15 | **SUNPHARMA** | **74.8** | **BUY-ON-DIPS** | STRONG BULLISH | 54.3 | -1.12% | 6.9% | -2.1% | 1889.80 | 1924.43 | 1820.54 | 1785.91 | 3.0 |
+| 1 | **RELIANCE** | **98.3** | **BUY WATCH** | STRONG BULLISH | 55.5 | -1.69% | 3.5% | 2.5% | 1344.30 | 1376.43 | 1280.04 | 1247.92 | 3.0 |
+| 2 | **ICICIBANK** | **98.3** | **BUY WATCH** | STRONG BULLISH | 63.7 | 0.09% | 18.7% | 15.5% | 1649.90 | 1630.71 | 1688.29 | 1707.48 | 3.0 |
+| 3 | **HDFCBANK** | **93.8** | **BUY WATCH** | STRONG BULLISH | 65.4 | -1.65% | 22.0% | 21.8% | 850.10 | 864.60 | 821.11 | 806.61 | 3.0 |
+| 4 | **LT** | **87.1** | **BUY WATCH** | STRONG BULLISH | 54.9 | -0.60% | 4.3% | 3.2% | 4101.10 | 4143.61 | 4016.07 | 3973.56 | 3.0 |
+| 5 | **AXISBANK** | **82.6** | **BUY WATCH** | STRONG BULLISH | 61.7 | 0.56% | 14.9% | 11.2% | 1395.30 | 1409.51 | 1366.88 | 1352.66 | 3.0 |
+| 6 | **MARUTI** | **82.6** | **BUY WATCH** | STRONG BULLISH | 60.7 | -2.34% | 18.9% | 4.7% | 13518.00 | 13803.16 | 12947.68 | 12662.52 | 3.0 |
+| 7 | **BAJFINANCE** | **82.6** | **BUY WATCH** | STRONG BULLISH | 53.8 | -0.52% | 12.6% | 2.3% | 1076.40 | 1093.36 | 1042.48 | 1025.52 | 3.0 |
+| 8 | **ULTRACEMCO** | **82.6** | **BUY WATCH** | STRONG BULLISH | 54.4 | -1.90% | 8.6% | 8.5% | 12338.00 | 12673.69 | 11666.63 | 11330.94 | 3.0 |
+| 9 | **SUNPHARMA** | **81.6** | **BUY WATCH** | STRONG BULLISH | 54.2 | -1.15% | 6.9% | -2.1% | 1889.80 | 1923.86 | 1821.67 | 1787.61 | 3.0 |
+| 10 | **ASIANPAINT** | **81.6** | **BUY WATCH** | STRONG BULLISH | 57.3 | 0.91% | 10.8% | -0.2% | 2573.30 | 2528.39 | 2663.11 | 2708.02 | 3.0 |
+| 11 | **BHARTIARTL** | **78.8** | **BUY WATCH** | BULLISH | 50.3 | -1.78% | 3.5% | 10.6% | 2052.00 | 2094.74 | 1966.53 | 1923.79 | 3.0 |
+| 12 | **KOTAKBANK** | **78.1** | **BUY WATCH** | STRONG BULLISH | 69.2 | -0.33% | 13.0% | 22.3% | — | — | — | — | — |
+| 13 | **HAL** | **77.5** | **BUY-ON-DIPS** | STRONG BULLISH | 73.4 | 0.53% | 12.0% | 13.8% | — | — | — | — | — |
+| 14 | **TCS** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 55.1 | -3.87% | 0.9% | 7.5% | — | — | — | — | — |
+| 15 | **SBIN** | **75.8** | **BUY-ON-DIPS** | STRONG BULLISH | 61.6 | -0.56% | 14.4% | 10.6% | — | — | — | — | — |
 
 ### 📊 Opportunity score map
 
-- **HAL** `██████████░░` **84.2/100** — BUY WATCH
+- **RELIANCE** `████████████` **98.3/100** — BUY WATCH
+- **ICICIBANK** `████████████` **98.3/100** — BUY WATCH
+- **HDFCBANK** `███████████░` **93.8/100** — BUY WATCH
+- **LT** `██████████░░` **87.1/100** — BUY WATCH
+- **AXISBANK** `██████████░░` **82.6/100** — BUY WATCH
 - **MARUTI** `██████████░░` **82.6/100** — BUY WATCH
-- **ITC** `██████████░░` **80.3/100** — BUY WATCH
-- **INFY** `█████████░░░` **78.8/100** — BUY WATCH
-- **ICICIBANK** `█████████░░░` **78.1/100** — BUY WATCH
-- **KOTAKBANK** `█████████░░░` **78.1/100** — BUY WATCH
-- **RELIANCE** `█████████░░░` **75.8/100** — BUY-ON-DIPS
-- **TCS** `█████████░░░` **75.8/100** — BUY-ON-DIPS
-- **HDFCBANK** `█████████░░░` **75.8/100** — BUY-ON-DIPS
-- **SBIN** `█████████░░░` **75.8/100** — BUY-ON-DIPS
+- **BAJFINANCE** `██████████░░` **82.6/100** — BUY WATCH
+- **ULTRACEMCO** `██████████░░` **82.6/100** — BUY WATCH
+- **SUNPHARMA** `██████████░░` **81.6/100** — BUY WATCH
+- **ASIANPAINT** `██████████░░` **81.6/100** — BUY WATCH
 
 # 💼 Investment ranking
 
 | # | Stock | Score | View | Quality | Valuation | Technical | Risk | 6M RS | P/E | ROE | D/E | Price | SL | Qty |
 |---:|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | **ICICIBANK** | **81.7** | **ACCUMULATE** | 81.0 | 74.0 | 100.0 | 42.0 | 23.3% | 20.21 | 16.5% | — | ₹1645.80 | ₹1587.97 | 9 |
-| 2 | **SBIN** | **79.8** | **ACCUMULATE** | 76.0 | 81.0 | 100.0 | 50.0 | 8.6% | 11.50 | 14.7% | — | ₹1127.00 | ₹1085.54 | 13 |
-| 3 | **KOTAKBANK** | **79.6** | **ACCUMULATE** | 73.0 | 74.0 | 100.0 | 42.0 | 27.2% | 23.54 | 11.8% | — | ₹515.95 | ₹498.81 | 29 |
-| 4 | **HAL** | **78.8** | **ACCUMULATE** | 100.0 | 47.0 | 96.0 | 42.0 | 19.2% | 37.22 | 23.6% | 0.02 | ₹5473.50 | ₹5268.54 | 2 |
-| 5 | **AXISBANK** | **77.4** | **ACCUMULATE** | 81.0 | 81.0 | 95.0 | 42.0 | -0.7% | 14.61 | 13.9% | — | ₹1400.20 | ₹1344.94 | 10 |
-| 6 | **TCS** | **73.3** | **ACCUMULATE** | 95.0 | 67.0 | 72.0 | 50.0 | 0.3% | 17.51 | 45.6% | 9.83 | ₹2522.00 | ₹2406.18 | 5 |
-| 7 | **HDFCBANK** | **73.2** | **ACCUMULATE** | 73.0 | 81.0 | 80.0 | 50.0 | 5.2% | 18.76 | 11.0% | — | ₹852.25 | ₹821.54 | 17 |
-| 8 | **ULTRACEMCO** | **72.9** | **ACCUMULATE** | 80.0 | 55.0 | 100.0 | 50.0 | 0.7% | 41.85 | 11.5% | 37.69 | ₹12377.00 | ₹11998.68 | 1 |
-| 9 | **BHARTIARTL** | **72.2** | **ACCUMULATE** | 88.0 | 47.0 | 93.0 | 50.0 | 4.1% | 40.51 | 21.4% | 100.02 | ₹2057.60 | ₹1988.36 | 7 |
-| 10 | **BAJFINANCE** | **70.4** | **WATCH** | 69.0 | 55.0 | 100.0 | 35.0 | 12.1% | 31.09 | 19.0% | 342.42 | ₹1081.20 | ₹1037.49 | 13 |
-| 11 | **SUNPHARMA** | **69.8** | **WATCH** | 77.0 | 55.0 | 95.0 | 50.0 | -4.2% | 42.62 | 13.1% | 3.62 | ₹1892.00 | ₹1829.39 | 7 |
-| 12 | **LT** | **69.5** | **WATCH** | 78.0 | 55.0 | 95.0 | 50.0 | -6.8% | 32.25 | 17.9% | 105.29 | ₹4119.60 | ₹4010.25 | 3 |
-| 13 | **ITC** | **68.5** | **WATCH** | 79.0 | 68.0 | 72.0 | 50.0 | -1.1% | 20.11 | 26.8% | 0.68 | ₹303.00 | ₹293.16 | 49 |
-| 14 | **RELIANCE** | **68.1** | **WATCH** | 77.0 | 74.0 | 72.0 | 50.0 | -7.3% | 22.22 | 8.8% | 44.33 | ₹1348.90 | ₹1307.14 | 11 |
-| 15 | **MARUTI** | **62.7** | **WATCH** | 69.0 | 61.0 | 72.0 | 50.0 | -6.3% | 31.67 | 12.9% | 0.08 | ₹13551.00 | ₹12978.32 | 1 |
-| 16 | **OIL** | **60.8** | **AVOID** | 93.0 | 81.0 | 25.0 | 50.0 | -18.1% | 7.67 | 15.8% | 58.79 | ₹435.40 | ₹419.72 | 34 |
-| 17 | **INFY** | **59.6** | **AVOID** | 79.0 | 75.0 | 40.0 | 50.0 | -14.1% | 15.28 | 29.9% | 8.57 | ₹1147.20 | ₹1098.99 | 13 |
-| 18 | **ONGC** | **57.0** | **AVOID** | 85.0 | 81.0 | 25.0 | 50.0 | -25.8% | 5.63 | 12.1% | 42.22 | ₹221.18 | ₹215.71 | 67 |
-| 19 | **TITAN** | **55.4** | **AVOID** | 68.0 | 37.0 | 65.0 | 35.0 | 4.8% | 58.08 | 45.3% | 218.56 | ₹4602.10 | ₹4419.19 | 3 |
-| 20 | **NTPC** | **55.4** | **AVOID** | 76.0 | 69.0 | 40.0 | 50.0 | -23.1% | 10.68 | 14.5% | 126.00 | ₹327.20 | ₹316.40 | 45 |
+| 1 | **ICICIBANK** | **81.7** | **ACCUMULATE** | 81.0 | 74.0 | 100.0 | 42.0 | 23.2% | 20.23 | 16.5% | — | ₹1647.00 | ₹1588.89 | 9 |
+| 2 | **SBIN** | **79.8** | **ACCUMULATE** | 76.0 | 81.0 | 100.0 | 50.0 | 8.7% | 11.52 | 14.7% | — | ₹1128.90 | ₹1087.44 | 13 |
+| 3 | **KOTAKBANK** | **78.6** | **ACCUMULATE** | 73.0 | 74.0 | 96.0 | 42.0 | 27.6% | 23.63 | 11.8% | — | ₹517.95 | ₹500.81 | 28 |
+| 4 | **HAL** | **78.6** | **ACCUMULATE** | 100.0 | 47.0 | 96.0 | 42.0 | 18.2% | 36.99 | 23.6% | 0.02 | ₹5437.50 | ₹5232.54 | 2 |
+| 5 | **AXISBANK** | **77.3** | **ACCUMULATE** | 81.0 | 81.0 | 95.0 | 42.0 | -0.9% | 14.60 | 13.9% | — | ₹1398.70 | ₹1343.44 | 10 |
+| 6 | **TCS** | **73.3** | **ACCUMULATE** | 95.0 | 67.0 | 72.0 | 50.0 | 0.2% | 17.52 | 45.6% | 9.83 | ₹2523.80 | ₹2407.99 | 5 |
+| 7 | **HDFCBANK** | **73.2** | **ACCUMULATE** | 73.0 | 81.0 | 80.0 | 50.0 | 5.3% | 18.79 | 11.0% | — | ₹853.75 | ₹823.04 | 17 |
+| 8 | **ULTRACEMCO** | **72.8** | **ACCUMULATE** | 80.0 | 55.0 | 100.0 | 50.0 | 0.5% | 41.81 | 11.5% | 37.69 | ₹12365.00 | ₹11986.68 | 1 |
+| 9 | **BHARTIARTL** | **72.2** | **ACCUMULATE** | 88.0 | 47.0 | 93.0 | 50.0 | 4.2% | 40.56 | 21.4% | 100.02 | ₹2060.00 | ₹1990.76 | 7 |
+| 10 | **BAJFINANCE** | **70.3** | **WATCH** | 69.0 | 55.0 | 100.0 | 35.0 | 12.0% | 31.08 | 19.0% | 342.42 | ₹1080.80 | ₹1037.09 | 13 |
+| 11 | **SUNPHARMA** | **69.7** | **WATCH** | 77.0 | 55.0 | 95.0 | 50.0 | -4.3% | 42.61 | 13.1% | 3.62 | ₹1891.40 | ₹1828.79 | 7 |
+| 12 | **LT** | **69.5** | **WATCH** | 78.0 | 55.0 | 95.0 | 50.0 | -7.2% | 32.15 | 17.9% | 105.29 | ₹4106.60 | ₹3997.25 | 3 |
+| 13 | **ITC** | **68.5** | **WATCH** | 79.0 | 68.0 | 72.0 | 50.0 | -1.1% | 20.13 | 26.8% | 0.68 | ₹303.40 | ₹293.56 | 49 |
+| 14 | **RELIANCE** | **68.1** | **WATCH** | 77.0 | 74.0 | 72.0 | 50.0 | -7.7% | 22.17 | 8.8% | 44.33 | ₹1345.50 | ₹1303.74 | 11 |
+| 15 | **MARUTI** | **62.7** | **WATCH** | 69.0 | 61.0 | 72.0 | 50.0 | -6.3% | 31.68 | 12.9% | 0.08 | ₹13555.00 | ₹12982.32 | 1 |
+| 16 | **OIL** | **60.8** | **AVOID** | 93.0 | 81.0 | 25.0 | 50.0 | -18.2% | 7.66 | 15.8% | 58.79 | ₹435.05 | ₹419.36 | 34 |
+| 17 | **ASIANPAINT** | **60.3** | **AVOID** | 90.0 | 37.0 | 67.0 | 50.0 | -13.4% | 50.93 | 23.0% | 20.51 | ₹2569.90 | ₹2475.37 | 5 |
+| 18 | **INFY** | **59.7** | **AVOID** | 79.0 | 75.0 | 40.0 | 50.0 | -13.8% | 15.34 | 29.9% | 8.57 | ₹1151.80 | ₹1103.51 | 13 |
+| 19 | **ONGC** | **57.0** | **AVOID** | 85.0 | 81.0 | 25.0 | 50.0 | -25.9% | 5.63 | 12.1% | 42.22 | ₹221.10 | ₹215.62 | 67 |
+| 20 | **TITAN** | **55.4** | **AVOID** | 68.0 | 37.0 | 65.0 | 35.0 | 4.9% | 58.18 | 45.3% | 218.56 | ₹4609.80 | ₹4426.89 | 3 |
 
 ## 📈 Investment score cards
 
@@ -98,12 +98,12 @@ Nifty **25605.35** · Change **-1.11%** · RSI **60.7** · EMA20 **25175.32** ·
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 81.0 | P/E | 20.21 |
+| Quality | 81.0 | P/E | 20.23 |
 | Valuation | 74.0 | ROE | 16.5% |
 | Technical | 100.0 | D/E | — |
 | Risk | 42.0 | Rev growth | 15.8% |
 
-**Levels:** Reference ₹1645.80 · SL **₹1587.97** · T1 **₹1722.90** · T2 **₹1800.00** · Position **9 shares**.
+**Levels:** Reference ₹1647.00 · SL **₹1588.89** · T1 **₹1724.48** · T2 **₹1801.96** · Position **9 shares**.
 
 ### 🥈 SBIN — ACCUMULATE
 
@@ -111,63 +111,64 @@ Nifty **25605.35** · Change **-1.11%** · RSI **60.7** · EMA20 **25175.32** ·
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 76.0 | P/E | 11.50 |
+| Quality | 76.0 | P/E | 11.52 |
 | Valuation | 81.0 | ROE | 14.7% |
 | Technical | 100.0 | D/E | — |
 | Risk | 50.0 | Rev growth | 7.8% |
 
-**Levels:** Reference ₹1127.00 · SL **₹1085.54** · T1 **₹1182.28** · T2 **₹1237.56** · Position **13 shares**.
+**Levels:** Reference ₹1128.90 · SL **₹1087.44** · T1 **₹1184.18** · T2 **₹1239.46** · Position **13 shares**.
 
 ### 🥉 KOTAKBANK — ACCUMULATE
 
-**79.6/100** `████████████████░░░░` · **Confidence:** MEDIUM · **Horizon:** 1–3 years
+**78.6/100** `████████████████░░░░` · **Confidence:** MEDIUM · **Horizon:** 1–3 years
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 73.0 | P/E | 23.54 |
+| Quality | 73.0 | P/E | 23.63 |
 | Valuation | 74.0 | ROE | 11.8% |
-| Technical | 100.0 | D/E | — |
+| Technical | 96.0 | D/E | — |
 | Risk | 42.0 | Rev growth | 20.7% |
 
-**Levels:** Reference ₹515.95 · SL **₹498.81** · T1 **₹538.81** · T2 **₹561.67** · Position **29 shares**.
+**Levels:** Reference ₹517.95 · SL **₹500.81** · T1 **₹540.81** · T2 **₹563.67** · Position **28 shares**.
 
 ### ▪️ HAL — ACCUMULATE
 
-**78.8/100** `████████████████░░░░` · **Confidence:** MEDIUM · **Horizon:** 1–3 years
+**78.6/100** `████████████████░░░░` · **Confidence:** MEDIUM · **Horizon:** 1–3 years
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 100.0 | P/E | 37.22 |
+| Quality | 100.0 | P/E | 36.99 |
 | Valuation | 47.0 | ROE | 23.6% |
 | Technical | 96.0 | D/E | 0.02 |
 | Risk | 42.0 | Rev growth | 14.9% |
 
-**Levels:** Reference ₹5473.50 · SL **₹5268.54** · T1 **₹5746.78** · T2 **₹6020.06** · Position **2 shares**.
+**Levels:** Reference ₹5437.50 · SL **₹5232.54** · T1 **₹5710.78** · T2 **₹5984.06** · Position **2 shares**.
 
 ### ▪️ AXISBANK — ACCUMULATE
 
-**77.4/100** `███████████████░░░░░` · **Confidence:** MEDIUM · **Horizon:** 1–3 years
+**77.3/100** `███████████████░░░░░` · **Confidence:** MEDIUM · **Horizon:** 1–3 years
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 81.0 | P/E | 14.61 |
+| Quality | 81.0 | P/E | 14.60 |
 | Valuation | 81.0 | ROE | 13.9% |
 | Technical | 95.0 | D/E | — |
 | Risk | 42.0 | Rev growth | 21.1% |
 
-**Levels:** Reference ₹1400.20 · SL **₹1344.94** · T1 **₹1473.88** · T2 **₹1547.56** · Position **10 shares**.
+**Levels:** Reference ₹1398.70 · SL **₹1343.44** · T1 **₹1472.38** · T2 **₹1546.06** · Position **10 shares**.
 
 
 # ⚡ Intraday setups
 
 | Stock | Direction | Trigger | Stop | T1 | T2 | R/R |
 |---|---|---:|---:|---:|---:|---:|
-| **HAL** | **LONG WATCH** | 5488.00 | 5237.55 | 5988.90 | 6239.35 | 3.0 |
-| **MARUTI** | **SHORT WATCH** | 13518.00 | 13806.35 | 12941.29 | 12652.94 | 3.0 |
-| **ITC** | **SHORT WATCH** | 302.40 | 307.75 | 291.70 | 286.35 | 3.0 |
-| **INFY** | **SHORT WATCH** | 1145.30 | 1170.26 | 1095.38 | 1070.42 | 3.0 |
-| **SUNPHARMA** | **SHORT WATCH** | 1889.80 | 1924.43 | 1820.54 | 1785.91 | 3.0 |
-| **TITAN** | **SHORT WATCH** | 4600.00 | 4691.92 | 4416.16 | 4324.24 | 3.0 |
+| **ICICIBANK** | **LONG WATCH** | 1649.90 | 1630.71 | 1688.29 | 1707.48 | 3.0 |
+| **ASIANPAINT** | **LONG WATCH** | 2573.30 | 2528.39 | 2663.11 | 2708.02 | 3.0 |
+| **RELIANCE** | **SHORT WATCH** | 1344.30 | 1376.43 | 1280.04 | 1247.92 | 3.0 |
+| **HDFCBANK** | **SHORT WATCH** | 850.10 | 864.60 | 821.11 | 806.61 | 3.0 |
+| **LT** | **SHORT WATCH** | 4101.10 | 4143.61 | 4016.07 | 3973.56 | 3.0 |
+| **AXISBANK** | **SHORT WATCH** | 1395.30 | 1409.51 | 1366.88 | 1352.66 | 3.0 |
+| **MARUTI** | **SHORT WATCH** | 13518.00 | 13803.16 | 12947.68 | 12662.52 | 3.0 |
 
 # 🚨 Risk / avoid
 
@@ -197,11 +198,15 @@ Nifty **25605.35** · Change **-1.11%** · RSI **60.7** · EMA20 **25175.32** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25611.95 → 25605.35
-- RSI: 60.8 → 60.7
-- RELIANCE: BUY WATCH → BUY-ON-DIPS
-- TCS: BUY WATCH → BUY-ON-DIPS
-- SBIN: BUY WATCH → BUY-ON-DIPS
+- Nifty: 25605.35 → 25630.05
+- RSI: 60.7 → 61.1
+- RELIANCE: BUY-ON-DIPS → BUY WATCH
+- HDFCBANK: BUY-ON-DIPS → BUY WATCH
+- LT: BUY-ON-DIPS → BUY WATCH
+- AXISBANK: BUY-ON-DIPS → BUY WATCH
+- BAJFINANCE: BUY-ON-DIPS → BUY WATCH
+- ULTRACEMCO: BUY-ON-DIPS → BUY WATCH
+- SUNPHARMA: BUY-ON-DIPS → BUY WATCH
 
 # 🏆 Today's final call
 
@@ -209,7 +214,7 @@ Nifty **25605.35** · Change **-1.11%** · RSI **60.7** · EMA20 **25175.32** ·
 |---|---|
 | Market | **RISK-ON** |
 | Best investment | **ICICIBANK** · ACCUMULATE |
-| Best trading setup | **HAL** |
+| Best trading setup | **RELIANCE** |
 | Top 3 investments | **ICICIBANK, SBIN, KOTAKBANK** |
 | Action | **Do not force a trade; wait for price + risk + thesis alignment.** |
 
