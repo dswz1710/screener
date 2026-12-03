@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-03T03:11:31.604401+00:00",
+  "generated_at": "2026-12-03T04:08:35.613992+00:00",
   "quotes": {
     "Brent crude": {
-      "value": 92.4000015258789,
-      "change_pct": -3.0735343007423532,
-      "asof": "2026-12-03T03:01:02+00:00"
+      "value": 92.56999969482422,
+      "change_pct": -2.895208311358044,
+      "asof": "2026-12-03T03:43:03+00:00"
     },
     "USD/INR": {
-      "value": 92.97000122070312,
-      "change_pct": 0.4807353359890687,
+      "value": 93.04499816894531,
+      "change_pct": 0.5617910357673228,
       "asof": "2026-12-03T00:00:00+00:00"
     },
     "India VIX": {
-      "value": 16.100000381469727,
-      "change_pct": 2.0925803051806025,
-      "asof": "2026-12-02T03:45:00+00:00"
+      "value": 15.15999984741211,
+      "change_pct": -5.838512495561865,
+      "asof": "2026-12-03T03:45:00+00:00"
     },
     "Nifty Bank": {
-      "value": 63785.55078125,
-      "change_pct": -0.596091038052482,
-      "asof": "2026-12-02T03:45:00+00:00"
+      "value": 63802.8515625,
+      "change_pct": 0.027123354800728805,
+      "asof": "2026-12-03T03:45:00+00:00"
     },
     "S&P 500": {
       "value": 7401.259765625,
@@ -54,5 +54,7 @@
       "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html"
     }
   ],
-  "notes": []
+  "notes": [
+    "Rupee weakness is elevated; importers and margin-sensitive sectors may face pressure."
+  ]
 }
