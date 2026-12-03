@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 3 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-03T10:34:25.294203+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-03T11:56:56.635218+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,7 +16,7 @@ Nifty **25648.50** · Change **-0.08%** · RSI **61.4** · EMA20 **25225.95** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 91.33 | -4.20% | Oil/inflation risk |
+| Brent crude | 90.97 | -4.57% | Oil/inflation risk |
 | USD/INR | 92.96 | 0.47% | Rupee pressure |
 | India VIX | 15.31 | -4.89% | Volatility gauge |
 | Nifty Bank | 63275.70 | -0.80% | Banking breadth |
@@ -199,15 +199,7 @@ Nifty **25648.50** · Change **-0.08%** · RSI **61.4** · EMA20 **25225.95** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25601.8 → 25648.5
-- RSI: 60.5 → 61.4
-- ICICIBANK: BUY-ON-DIPS → BUY WATCH
-- TCS: BUY-ON-DIPS → BUY WATCH
-- BAJFINANCE: BUY-ON-DIPS → BUY WATCH
-- HDFCBANK: BUY-ON-DIPS → BUY WATCH
-- LT: WAIT → BUY WATCH
-- MARUTI: WAIT → BUY WATCH
-- SBIN: BUY-ON-DIPS → BUY WATCH
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
