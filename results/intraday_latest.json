@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:26:03.868034+00:00",
+  "generated_at": "2026-12-04T17:19:53.780090+00:00",
   "mode": "open",
   "market": {
     "price": 25698.9,
@@ -8,7 +8,7 @@
     "ema20": 25271.0,
     "ema50": 24494.81,
     "ema200": 24289.56,
-    "atr": 375.4,
+    "atr": 375.38,
     "volume_ratio": 0.0,
     "return20_pct": 7.25,
     "return60_pct": 7.54,
@@ -1214,7 +1214,7 @@
       },
       "intraday": {
         "intraday_price": 16.77,
-        "vwap": 17.02,
+        "vwap": 17.03,
         "intraday_ema20": 16.73,
         "intraday_ema50": 16.68,
         "intraday_volume_ratio": 2.68,
@@ -1223,9 +1223,9 @@
         "intraday_direction": "SHORT WATCH",
         "intraday_score": 70,
         "trigger": 16.62,
-        "stop_loss": 17.02,
-        "target1": 15.82,
-        "target2": 15.41,
+        "stop_loss": 17.03,
+        "target1": 15.81,
+        "target2": 15.4,
         "risk_reward": 3.0
       },
       "catalyst": null,
