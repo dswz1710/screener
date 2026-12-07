@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 7 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-07T20:17:05.021730+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-07T22:04:50.726527+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25698.90** · Change **0.20%** · RSI **62.0** · EMA20 **25271.00** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 89.52 | -2.30% | Oil/inflation risk |
+| Brent crude | 89.46 | -2.37% | Oil/inflation risk |
 | USD/INR | 92.71 | 0.50% | Rupee pressure |
 | India VIX | 15.06 | -1.63% | Volatility gauge |
 | Nifty Bank | 64118.75 | 1.33% | Banking breadth |
-| S&P 500 | 7213.64 | -1.14% | Global risk cue |
-| Nasdaq | 23806.71 | -1.57% | Global tech cue |
+| S&P 500 | 7222.54 | -1.02% | Global risk cue |
+| Nasdaq | 23826.04 | -1.49% | Global tech cue |
 
 - Rupee weakness is elevated; importers and margin-sensitive sectors may face pressure.
 
@@ -62,7 +62,7 @@ Nifty **25698.90** · Change **0.20%** · RSI **62.0** · EMA20 **25271.00** · 
 
 | # | Stock | Score | View | Quality | Valuation | Technical | Risk | 6M RS | P/E | ROE | D/E | Price | SL | Qty |
 |---:|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | **ICICIBANK** | **81.8** | **ACCUMULATE** | 81.0 | 74.0 | 100.0 | 42.0 | 24.1% | 20.29 | 16.5% | — | ₹1663.00 | ₹1602.12 | 9 |
+| 1 | **ICICIBANK** | **81.8** | **ACCUMULATE** | 81.0 | 74.0 | 100.0 | 42.0 | 24.1% | 20.72 | 16.5% | — | ₹1663.00 | ₹1602.12 | 9 |
 | 2 | **AXISBANK** | **79.8** | **ACCUMULATE** | 81.0 | 81.0 | 100.0 | 42.0 | 5.2% | 15.17 | 13.9% | — | ₹1443.00 | ₹1384.63 | 10 |
 | 3 | **SBIN** | **79.3** | **ACCUMULATE** | 76.0 | 81.0 | 100.0 | 50.0 | 6.3% | 11.53 | 14.7% | — | ₹1126.90 | ₹1084.87 | 13 |
 | 4 | **KOTAKBANK** | **78.6** | **ACCUMULATE** | 73.0 | 74.0 | 96.0 | 42.0 | 29.3% | 24.21 | 11.8% | — | ₹529.95 | ₹511.22 | 28 |
@@ -91,7 +91,7 @@ Nifty **25698.90** · Change **0.20%** · RSI **62.0** · EMA20 **25271.00** · 
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 81.0 | P/E | 20.29 |
+| Quality | 81.0 | P/E | 20.72 |
 | Valuation | 74.0 | ROE | 16.5% |
 | Technical | 100.0 | D/E | — |
 | Risk | 42.0 | Rev growth | 15.8% |
@@ -194,8 +194,7 @@ Nifty **25698.90** · Change **0.20%** · RSI **62.0** · EMA20 **25271.00** · 
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25921.2 → 25698.9
-- RSI: 64.8 → 62.0
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
