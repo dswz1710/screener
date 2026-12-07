@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 7 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-07T16:00:01.670563+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-07T17:24:57.564376+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25921.20** · Change **0.87%** · RSI **64.8** · EMA20 **25332.92** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 91.91 | 0.31% | Oil/inflation risk |
+| Brent crude | 90.65 | -1.07% | Oil/inflation risk |
 | USD/INR | 92.71 | 0.50% | Rupee pressure |
 | India VIX | 15.06 | 0.00% | Volatility gauge |
 | Nifty Bank | 64265.60 | 0.23% | Banking breadth |
-| S&P 500 | 7226.07 | -0.97% | Global risk cue |
-| Nasdaq | 23834.25 | -1.46% | Global tech cue |
+| S&P 500 | 7215.51 | -1.12% | Global risk cue |
+| Nasdaq | 23791.45 | -1.63% | Global tech cue |
 
 - Rupee weakness is elevated; importers and margin-sensitive sectors may face pressure.
 
