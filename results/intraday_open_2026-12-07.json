@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:15:24.555127+00:00",
+  "generated_at": "2026-12-07T16:00:01.670563+00:00",
   "mode": "open",
   "market": {
     "price": 25921.2,
@@ -1279,8 +1279,8 @@
         "intraday_score": 70,
         "trigger": 16.92,
         "stop_loss": 16.59,
-        "target1": 17.59,
-        "target2": 17.93,
+        "target1": 17.58,
+        "target2": 17.91,
         "risk_reward": 3.0
       },
       "catalyst": null,
