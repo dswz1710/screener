@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 8 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-08T14:32:39.237151+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-08T14:56:12.923037+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25935.35** · Change **0.05%** · RSI **64.9** · EMA20 **25390.29** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 90.05 | 0.18% | Oil/inflation risk |
+| Brent crude | 89.93 | 0.04% | Oil/inflation risk |
 | USD/INR | 92.53 | -0.48% | Rupee pressure |
 | India VIX | 14.43 | -3.53% | Volatility gauge |
 | Nifty Bank | 64155.65 | -0.17% | Banking breadth |
-| S&P 500 | 7245.88 | 0.32% | Global risk cue |
-| Nasdaq | 23910.32 | 0.35% | Global tech cue |
+| S&P 500 | 7261.08 | 0.53% | Global risk cue |
+| Nasdaq | 24027.36 | 0.84% | Global tech cue |
 
 ### 📰 Fresh market headlines
 
@@ -196,11 +196,7 @@ Nifty **25935.35** · Change **0.05%** · RSI **64.9** · EMA20 **25390.29** · 
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25698.9 → 25935.35
-- RSI: 62.0 → 64.9
-- ULTRACEMCO: WAIT → BUY WATCH
-- TCS: BUY WATCH → BUY-ON-DIPS
-- HDFCBANK: BUY WATCH → BUY-ON-DIPS
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
