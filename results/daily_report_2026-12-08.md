@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 8 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-08T14:56:12.923037+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-08T15:47:49.526342+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25935.35** · Change **0.05%** · RSI **64.9** · EMA20 **25390.29** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 89.93 | 0.04% | Oil/inflation risk |
+| Brent crude | 89.84 | -0.06% | Oil/inflation risk |
 | USD/INR | 92.53 | -0.48% | Rupee pressure |
 | India VIX | 14.43 | -3.53% | Volatility gauge |
 | Nifty Bank | 64155.65 | -0.17% | Banking breadth |
-| S&P 500 | 7261.08 | 0.53% | Global risk cue |
-| Nasdaq | 24027.36 | 0.84% | Global tech cue |
+| S&P 500 | 7221.15 | -0.02% | Global risk cue |
+| Nasdaq | 23879.94 | 0.23% | Global tech cue |
 
 ### 📰 Fresh market headlines
 
@@ -67,7 +67,7 @@ Nifty **25935.35** · Change **0.05%** · RSI **64.9** · EMA20 **25390.29** · 
 
 | # | Stock | Score | View | Quality | Valuation | Technical | Risk | 6M RS | P/E | ROE | D/E | Price | SL | Qty |
 |---:|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | **ICICIBANK** | **81.2** | **ACCUMULATE** | 81.0 | 74.0 | 100.0 | 42.0 | 21.1% | 20.90 | 16.5% | — | ₹1666.50 | ₹1605.88 | 9 |
+| 1 | **ICICIBANK** | **81.2** | **ACCUMULATE** | 81.0 | 74.0 | 100.0 | 42.0 | 21.1% | 20.47 | 16.5% | — | ₹1666.50 | ₹1605.88 | 9 |
 | 2 | **KOTAKBANK** | **79.6** | **ACCUMULATE** | 73.0 | 74.0 | 100.0 | 42.0 | 26.5% | 24.04 | 11.8% | — | ₹518.80 | ₹499.64 | 28 |
 | 3 | **AXISBANK** | **79.0** | **ACCUMULATE** | 81.0 | 81.0 | 100.0 | 42.0 | 1.2% | 14.89 | 13.9% | — | ₹1427.00 | ₹1368.29 | 10 |
 | 4 | **HAL** | **78.9** | **ACCUMULATE** | 100.0 | 47.0 | 96.0 | 42.0 | 19.6% | 38.40 | 23.6% | 0.02 | ₹5505.00 | ₹5310.91 | 2 |
@@ -96,7 +96,7 @@ Nifty **25935.35** · Change **0.05%** · RSI **64.9** · EMA20 **25390.29** · 
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 81.0 | P/E | 20.90 |
+| Quality | 81.0 | P/E | 20.47 |
 | Valuation | 74.0 | ROE | 16.5% |
 | Technical | 100.0 | D/E | — |
 | Risk | 42.0 | Rev growth | 15.8% |
