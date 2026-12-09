@@ -1,37 +1,58 @@
 {
-  "generated_at": "2026-12-08T21:57:04.706995+00:00",
+  "generated_at": "2026-12-09T16:52:18.815389+00:00",
   "quotes": {
     "Brent crude": {
-      "value": 90.7300033569336,
-      "change_pct": 0.9344798898528905,
-      "asof": "2026-12-08T05:00:00+00:00"
+      "value": 88.18000030517578,
+      "change_pct": -2.831955586583157,
+      "asof": "2026-12-09T05:00:00+00:00"
     },
     "USD/INR": {
-      "value": 92.5250015258789,
-      "change_pct": -0.48185822651062304,
-      "asof": "2026-12-08T00:00:00+00:00"
+      "value": 92.427001953125,
+      "change_pct": -0.3238534820728667,
+      "asof": "2026-12-09T00:00:00+00:00"
     },
     "India VIX": {
-      "value": 14.960000038146973,
-      "change_pct": -0.664013138668107,
-      "asof": "2026-12-08T03:45:00+00:00"
+      "value": 14.432499885559082,
+      "change_pct": 0.01732210901204123,
+      "asof": "2026-12-09T03:45:00+00:00"
     },
     "Nifty Bank": {
-      "value": 64265.6015625,
-      "change_pct": 0.22903060727166302,
-      "asof": "2026-12-08T03:45:00+00:00"
+      "value": 64295.94921875,
+      "change_pct": 0.2186881197010715,
+      "asof": "2026-12-09T03:45:00+00:00"
     },
     "S&P 500": {
-      "value": 7257.080078125,
-      "change_pct": 0.4782256501963733,
-      "asof": "2026-12-08T14:30:00+00:00"
+      "value": 7250.93994140625,
+      "change_pct": -0.0846089150546625,
+      "asof": "2026-12-09T14:30:00+00:00"
     },
     "Nasdaq": {
-      "value": 24026.10546875,
-      "change_pct": 0.8396964586735889,
-      "asof": "2026-12-08T14:30:00+00:00"
+      "value": 24025.6953125,
+      "change_pct": -0.0017233855616693994,
+      "asof": "2026-12-09T14:30:00+00:00"
     }
   },
-  "headlines": [],
+  "headlines": [
+    {
+      "source": "Moneycontrol",
+      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html"
+    },
+    {
+      "source": "Moneycontrol",
+      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html"
+    },
+    {
+      "source": "Moneycontrol",
+      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html"
+    },
+    {
+      "source": "Moneycontrol",
+      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html"
+    }
+  ],
   "notes": []
 }
