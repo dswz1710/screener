@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 9 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-09T16:51:59.700498+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-09T17:24:07.775666+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25963.35** · Change **0.11%** · RSI **65.3** · EMA20 **25444.87** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.18 | -2.83% | Oil/inflation risk |
+| Brent crude | 87.92 | -3.12% | Oil/inflation risk |
 | USD/INR | 92.43 | -0.32% | Rupee pressure |
 | India VIX | 14.43 | 0.02% | Volatility gauge |
 | Nifty Bank | 64295.95 | 0.22% | Banking breadth |
-| S&P 500 | 7250.94 | -0.08% | Global risk cue |
-| Nasdaq | 24025.70 | -0.00% | Global tech cue |
+| S&P 500 | 7246.61 | -0.14% | Global risk cue |
+| Nasdaq | 24003.17 | -0.10% | Global tech cue |
 
 ### 📰 Fresh market headlines
 
@@ -78,14 +78,14 @@ Nifty **25963.35** · Change **0.11%** · RSI **65.3** · EMA20 **25444.87** · 
 | 9 | **BAJFINANCE** | **70.5** | **WATCH** | 69.0 | 55.0 | 100.0 | 35.0 | 12.9% | 31.37 | 19.0% | 342.42 | ₹1090.90 | ₹1046.16 | 13 |
 | 10 | **LT** | **69.8** | **WATCH** | 78.0 | 55.0 | 95.0 | 50.0 | -5.5% | 31.80 | 17.9% | 105.29 | ₹4137.50 | ₹4029.89 | 3 |
 | 11 | **SUNPHARMA** | **69.8** | **WATCH** | 77.0 | 55.0 | 95.0 | 50.0 | -4.0% | 42.28 | 13.1% | 3.62 | ₹1937.10 | ₹1873.44 | 7 |
-| 12 | **INFY** | **69.1** | **WATCH** | 79.0 | 75.0 | 72.0 | 50.0 | -6.8% | 16.68 | 29.9% | 8.57 | ₹1252.80 | ₹1194.24 | 11 |
+| 12 | **INFY** | **69.1** | **WATCH** | 79.0 | 75.0 | 72.0 | 50.0 | -6.8% | 16.59 | 29.9% | 8.57 | ₹1252.80 | ₹1194.24 | 11 |
 | 13 | **ITC** | **67.8** | **WATCH** | 79.0 | 68.0 | 72.0 | 50.0 | -4.8% | 20.11 | 26.8% | 0.68 | ₹300.50 | ₹291.80 | 49 |
 | 14 | **BHARTIARTL** | **67.6** | **WATCH** | 88.0 | 47.0 | 78.0 | 50.0 | -0.3% | 39.99 | 21.4% | 100.02 | ₹2030.90 | ₹1962.22 | 7 |
 | 15 | **TITAN** | **63.4** | **WATCH** | 68.0 | 37.0 | 100.0 | 35.0 | 1.4% | 60.15 | 45.3% | 218.56 | ₹4765.80 | ₹4578.78 | 3 |
 | 16 | **MARUTI** | **62.4** | **WATCH** | 69.0 | 61.0 | 72.0 | 50.0 | -7.7% | 31.48 | 12.9% | 0.08 | ₹13500.00 | ₹12961.60 | 1 |
 | 17 | **OIL** | **60.1** | **AVOID** | 93.0 | 81.0 | 25.0 | 50.0 | -21.6% | 7.65 | 15.8% | 58.79 | ₹436.00 | ₹421.88 | 34 |
 | 18 | **ASIANPAINT** | **59.9** | **AVOID** | 90.0 | 37.0 | 67.0 | 50.0 | -15.4% | 51.05 | 23.0% | 20.51 | ₹2575.80 | ₹2493.14 | 5 |
-| 19 | **RELIANCE** | **57.6** | **AVOID** | 77.0 | 74.0 | 30.0 | 50.0 | -7.4% | 21.83 | 8.8% | 44.33 | ₹1324.90 | ₹1280.92 | 11 |
+| 19 | **RELIANCE** | **57.6** | **AVOID** | 77.0 | 74.0 | 30.0 | 50.0 | -7.4% | 22.03 | 8.8% | 44.33 | ₹1324.90 | ₹1280.92 | 11 |
 | 20 | **ONGC** | **57.0** | **AVOID** | 85.0 | 81.0 | 25.0 | 50.0 | -28.6% | 5.66 | 12.1% | 42.22 | ₹221.59 | ₹216.69 | 67 |
 
 ## 📈 Investment score cards
@@ -196,11 +196,7 @@ Nifty **25963.35** · Change **0.11%** · RSI **65.3** · EMA20 **25444.87** · 
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25921.2 → 25963.35
-- RSI: 64.8 → 65.3
-- LT: BUY-ON-DIPS → BUY WATCH
-- ITC: BUY-ON-DIPS → BUY WATCH
-- ULTRACEMCO: BUY-ON-DIPS → BUY WATCH
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
