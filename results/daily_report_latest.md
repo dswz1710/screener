@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 11 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-11T19:41:46.696433+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-11T20:08:50.278181+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25719.45** · Change **-0.94%** · RSI **59.5** · EMA20 **25471.02** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 83.01 | -7.95% | Oil/inflation risk |
+| Brent crude | 82.90 | -8.07% | Oil/inflation risk |
 | USD/INR | 92.32 | -0.19% | Rupee pressure |
 | India VIX | 14.52 | 0.48% | Volatility gauge |
 | Nifty Bank | 63869.55 | -0.66% | Banking breadth |
-| S&P 500 | 7089.22 | 0.61% | Global risk cue |
-| Nasdaq | 23616.57 | 1.21% | Global tech cue |
+| S&P 500 | 7072.55 | 0.37% | Global risk cue |
+| Nasdaq | 23570.40 | 1.01% | Global tech cue |
 
 # 🎯 Trading opportunities
 
@@ -192,8 +192,7 @@ Nifty **25719.45** · Change **-0.94%** · RSI **59.5** · EMA20 **25471.02** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- ICICIBANK: BUY-ON-DIPS → BUY WATCH
-- ULTRACEMCO: BUY-ON-DIPS → BUY WATCH
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
