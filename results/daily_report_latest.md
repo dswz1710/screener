@@ -1,6 +1,6 @@
-## 🇮🇳 Market Pulse — 10 December 2026
+## 🇮🇳 Market Pulse — 11 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-10T23:37:10.379122+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-11T01:53:35.533538+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,19 @@ Nifty **25963.35** · Change **0.11%** · RSI **65.3** · EMA20 **25444.87** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 89.53 | -0.19% | Oil/inflation risk |
-| USD/INR | 92.66 | 0.12% | Rupee pressure |
+| Brent crude | 89.42 | -0.31% | Oil/inflation risk |
+| USD/INR | 92.66 | 0.17% | Rupee pressure |
 | India VIX | 14.45 | 0.14% | Volatility gauge |
 | Nifty Bank | 64295.95 | 0.22% | Banking breadth |
 | S&P 500 | 7046.57 | -2.91% | Global risk cue |
 | Nasdaq | 23334.34 | -3.03% | Global tech cue |
+
+### 📰 Fresh market headlines
+
+- **Moneycontrol:** Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher
+- **Moneycontrol:** Sensex, Nifty gain for third day in a row; easing volatility to support bull trend
+- **Moneycontrol:** Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years
+- **Moneycontrol:** Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action
 
 # 🎯 Trading opportunities
 
