@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 11 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-11T02:50:24.860776+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-11T03:26:21.978984+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,8 +16,8 @@ Nifty **25719.45** · Change **-0.94%** · RSI **59.5** · EMA20 **25471.02** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.61 | -1.22% | Oil/inflation risk |
-| USD/INR | 92.66 | 0.17% | Rupee pressure |
+| Brent crude | 88.34 | -2.04% | Oil/inflation risk |
+| USD/INR | 92.76 | 0.29% | Rupee pressure |
 | India VIX | 14.52 | 0.48% | Volatility gauge |
 | Nifty Bank | 63869.55 | -0.66% | Banking breadth |
 | S&P 500 | 7046.57 | -2.91% | Global risk cue |
@@ -68,12 +68,12 @@ Nifty **25719.45** · Change **-0.94%** · RSI **59.5** · EMA20 **25471.02** ·
 | # | Stock | Score | View | Quality | Valuation | Technical | Risk | 6M RS | P/E | ROE | D/E | Price | SL | Qty |
 |---:|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | **ICICIBANK** | **80.9** | **ACCUMULATE** | 81.0 | 74.0 | 100.0 | 42.0 | 19.5% | 20.40 | 16.5% | — | ₹1660.00 | ₹1598.66 | 9 |
-| 2 | **KOTAKBANK** | **80.0** | **ACCUMULATE** | 73.0 | 74.0 | 100.0 | 50.0 | 22.9% | 23.63 | 11.8% | — | ₹510.00 | ₹491.22 | 29 |
+| 2 | **KOTAKBANK** | **80.0** | **ACCUMULATE** | 73.0 | 74.0 | 100.0 | 50.0 | 22.9% | 24.05 | 11.8% | — | ₹510.00 | ₹491.22 | 29 |
 | 3 | **AXISBANK** | **78.7** | **ACCUMULATE** | 81.0 | 81.0 | 100.0 | 42.0 | -0.5% | 14.86 | 13.9% | — | ₹1424.00 | ₹1364.91 | 10 |
 | 4 | **SBIN** | **78.5** | **ACCUMULATE** | 76.0 | 81.0 | 100.0 | 50.0 | 2.1% | 11.61 | 14.7% | — | ₹1130.50 | ₹1092.61 | 13 |
 | 5 | **HAL** | **78.5** | **ACCUMULATE** | 100.0 | 47.0 | 96.0 | 42.0 | 17.8% | 38.66 | 23.6% | 0.02 | ₹5475.00 | ₹5261.64 | 2 |
-| 6 | **TCS** | **77.9** | **ACCUMULATE** | 95.0 | 67.0 | 80.0 | 50.0 | 13.5% | 18.54 | 45.6% | 9.83 | ₹2670.10 | ₹2535.19 | 5 |
-| 7 | **HDFCBANK** | **73.2** | **ACCUMULATE** | 73.0 | 81.0 | 80.0 | 50.0 | 5.0% | 18.76 | 11.0% | — | ₹854.00 | ₹822.68 | 17 |
+| 6 | **TCS** | **77.9** | **ACCUMULATE** | 95.0 | 67.0 | 80.0 | 50.0 | 13.5% | 18.70 | 45.6% | 9.83 | ₹2670.10 | ₹2535.19 | 5 |
+| 7 | **HDFCBANK** | **73.2** | **ACCUMULATE** | 73.0 | 81.0 | 80.0 | 50.0 | 5.0% | 19.04 | 11.0% | — | ₹854.00 | ₹822.68 | 17 |
 | 8 | **ULTRACEMCO** | **71.5** | **WATCH** | 80.0 | 55.0 | 93.0 | 50.0 | 2.7% | 41.31 | 11.5% | 37.69 | ₹12235.00 | ₹11807.29 | 1 |
 | 9 | **BAJFINANCE** | **70.9** | **WATCH** | 69.0 | 55.0 | 100.0 | 35.0 | 14.6% | 30.86 | 19.0% | 342.42 | ₹1090.90 | ₹1046.16 | 13 |
 | 10 | **LT** | **70.1** | **WATCH** | 78.0 | 55.0 | 95.0 | 50.0 | -3.9% | 31.85 | 17.9% | 105.29 | ₹4137.50 | ₹4029.89 | 3 |
@@ -109,7 +109,7 @@ Nifty **25719.45** · Change **-0.94%** · RSI **59.5** · EMA20 **25471.02** ·
 
 | Metric | Score | Metric | Value |
 |---|---:|---|---:|
-| Quality | 73.0 | P/E | 23.63 |
+| Quality | 73.0 | P/E | 24.05 |
 | Valuation | 74.0 | ROE | 11.8% |
 | Technical | 100.0 | D/E | — |
 | Risk | 50.0 | Rev growth | 20.7% |
@@ -197,8 +197,7 @@ Nifty **25719.45** · Change **-0.94%** · RSI **59.5** · EMA20 **25471.02** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25963.35 → 25719.45
-- RSI: 65.3 → 59.5
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
