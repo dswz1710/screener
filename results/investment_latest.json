@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:45:26.734038+05:30",
+  "generated_at": "2026-12-12T03:45:15.962736+05:30",
   "capital": 100000.0,
   "risk_per_position_pct": 1.0,
   "max_position_pct": 15.0,
@@ -902,7 +902,7 @@
       "ret1y_pct": null,
       "from_52w_high_pct": -22.57,
       "pe": 52.76913,
-      "forward_pe": 44.001892,
+      "forward_pe": 46.427532,
       "pb": 3.4123113,
       "roe_pct": 6.44,
       "debt_to_equity": 113.711,
