@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T01:50:00.574321+00:00",
+  "generated_at": "2026-12-12T02:46:41.435536+00:00",
   "market": {
-    "price": 25719.45,
-    "change_pct": -0.94,
-    "rsi": 59.5,
-    "ema20": 25471.02,
-    "ema50": 24699.91,
-    "ema200": 24340.75,
-    "atr": 370.54,
-    "volume_ratio": 0.85,
-    "return20_pct": 1.84,
-    "return60_pct": 9.55,
+    "price": 25921.8,
+    "change_pct": 0.79,
+    "rsi": 62.5,
+    "ema20": 25513.95,
+    "ema50": 24747.83,
+    "ema200": 24356.49,
+    "atr": 366.29,
+    "volume_ratio": 0.82,
+    "return20_pct": 2.46,
+    "return60_pct": 10.79,
     "52w_high": 26373.2,
     "52w_low": 22179.9,
     "technical_score": 97.0,
     "trend": "STRONG BULLISH",
     "regime": "RISK-ON",
-    "support": 24699.91,
-    "major_support": 24340.75,
-    "recovery_zone": 25471.02
+    "support": 24747.83,
+    "major_support": 24356.49,
+    "recovery_zone": 25513.95
   },
   "ranked_opportunities": [
     {
