@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 12 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-12T02:46:25.698004+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-12T03:22:17.797789+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -199,8 +199,7 @@ Nifty **25921.80** · Change **0.79%** · RSI **62.5** · EMA20 **25513.95** · 
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25719.45 → 25921.8
-- RSI: 59.5 → 62.5
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
