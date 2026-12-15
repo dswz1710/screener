@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 15 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-15T23:15:02.997227+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-15T23:52:17.089660+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,7 +16,7 @@ Nifty **25931.50** · Change **0.04%** · RSI **62.6** · EMA20 **25553.72** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 81.90 | -3.40% | Oil/inflation risk |
+| Brent crude | 81.75 | -3.57% | Oil/inflation risk |
 | USD/INR | 91.98 | -0.43% | Rupee pressure |
 | India VIX | 14.97 | 0.81% | Volatility gauge |
 | Nifty Bank | 64391.65 | -0.25% | Banking breadth |
@@ -192,12 +192,7 @@ Nifty **25931.50** · Change **0.04%** · RSI **62.6** · EMA20 **25553.72** · 
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25947.15 → 25931.5
-- RSI: 62.9 → 62.6
-- BAJFINANCE: BUY-ON-DIPS → BUY WATCH
-- ASIANPAINT: BUY-ON-DIPS → BUY WATCH
-- SBIN: BUY-ON-DIPS → BUY WATCH
-- ITC: BUY-ON-DIPS → BUY WATCH
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
