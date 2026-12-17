@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 17 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-17T10:36:10.966775+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-17T11:11:02.872383+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,8 +16,8 @@ Nifty **25660.25** · Change **-0.03%** · RSI **55.8** · EMA20 **25600.64** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 85.92 | -0.30% | Oil/inflation risk |
-| USD/INR | 92.29 | 0.31% | Rupee pressure |
+| Brent crude | 86.00 | -0.21% | Oil/inflation risk |
+| USD/INR | 92.09 | 0.09% | Rupee pressure |
 | India VIX | 14.16 | -2.86% | Volatility gauge |
 | Nifty Bank | 63579.75 | 0.52% | Banking breadth |
 | S&P 500 | 6974.08 | 1.17% | Global risk cue |
@@ -199,12 +199,7 @@ Nifty **25660.25** · Change **-0.03%** · RSI **55.8** · EMA20 **25600.64** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25625.8 → 25660.25
-- RSI: 55.0 → 55.8
-- ICICIBANK: BUY-ON-DIPS → BUY WATCH
-- ASIANPAINT: WAIT → BUY WATCH
-- BAJFINANCE: BUY-ON-DIPS → BUY WATCH
-- HAL: BUY-ON-DIPS → BUY WATCH
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
