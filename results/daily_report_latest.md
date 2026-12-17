@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 17 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-17T15:59:14.323437+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-17T16:33:38.542291+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25660.25** · Change **-0.03%** · RSI **55.8** · EMA20 **25600.64** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 87.04 | 1.00% | Oil/inflation risk |
+| Brent crude | 87.10 | 1.07% | Oil/inflation risk |
 | USD/INR | 92.28 | 0.30% | Rupee pressure |
 | India VIX | 14.16 | -2.86% | Volatility gauge |
 | Nifty Bank | 63579.75 | 0.52% | Banking breadth |
-| S&P 500 | 7132.03 | 2.26% | Global risk cue |
-| Nasdaq | 24145.90 | 2.97% | Global tech cue |
+| S&P 500 | 7159.16 | 2.65% | Global risk cue |
+| Nasdaq | 24275.88 | 3.53% | Global tech cue |
 
 ### 📰 Fresh market headlines
 
