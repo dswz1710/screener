@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T15:15:26.287909+00:00",
+  "generated_at": "2026-12-18T15:55:21.822249+00:00",
   "quotes": {
     "Brent crude": {
-      "value": 88.18000030517578,
-      "change_pct": -1.6506840246305332,
+      "value": 88.36000061035156,
+      "change_pct": -1.4499252717599442,
       "asof": "2026-12-18T05:00:00+00:00"
     },
     "USD/INR": {
@@ -22,37 +22,16 @@
       "asof": "2026-12-18T03:45:00+00:00"
     },
     "S&P 500": {
-      "value": 7226.68994140625,
-      "change_pct": 0.41811193260272717,
+      "value": 7271.27978515625,
+      "change_pct": 1.037707896598583,
       "asof": "2026-12-18T14:30:00+00:00"
     },
     "Nasdaq": {
-      "value": 24487.1875,
-      "change_pct": 0.2743952475267708,
+      "value": 24658.22265625,
+      "change_pct": 0.9747797591835416,
       "asof": "2026-12-18T14:30:00+00:00"
     }
   },
-  "headlines": [
-    {
-      "source": "Moneycontrol",
-      "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
-      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html"
-    },
-    {
-      "source": "Moneycontrol",
-      "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html"
-    },
-    {
-      "source": "Moneycontrol",
-      "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
-      "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html"
-    },
-    {
-      "source": "Moneycontrol",
-      "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
-      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html"
-    }
-  ],
+  "headlines": [],
   "notes": []
 }
