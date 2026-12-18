@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 18 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-18T15:55:09.489143+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-18T16:14:33.592216+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,19 @@ Nifty **25728.55** · Change **0.27%** · RSI **57.2** · EMA20 **25612.82** · 
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.36 | -1.45% | Oil/inflation risk |
+| Brent crude | 88.21 | -1.62% | Oil/inflation risk |
 | USD/INR | 92.29 | 0.22% | Rupee pressure |
-| India VIX | 13.39 | -5.42% | Volatility gauge |
+| India VIX | 14.16 | -2.88% | Volatility gauge |
 | Nifty Bank | 63909.60 | 0.52% | Banking breadth |
-| S&P 500 | 7271.28 | 1.04% | Global risk cue |
-| Nasdaq | 24658.22 | 0.97% | Global tech cue |
+| S&P 500 | 7289.38 | 1.29% | Global risk cue |
+| Nasdaq | 24719.85 | 1.23% | Global tech cue |
+
+### 📰 Fresh market headlines
+
+- **Moneycontrol:** Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher
+- **Moneycontrol:** Sensex, Nifty gain for third day in a row; easing volatility to support bull trend
+- **Moneycontrol:** Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years
+- **Moneycontrol:** Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action
 
 # 🎯 Trading opportunities
 
@@ -73,12 +80,12 @@ Nifty **25728.55** · Change **0.27%** · RSI **57.2** · EMA20 **25612.82** · 
 | 11 | **SUNPHARMA** | **67.3** | **WATCH** | 77.0 | 45.0 | 85.0 | 42.0 | 12.4% | 47.50 | 13.1% | 3.62 | ₹2170.80 | ₹2097.93 | 6 |
 | 12 | **ULTRACEMCO** | **65.2** | **WATCH** | 80.0 | 55.0 | 70.0 | 50.0 | -0.3% | 40.98 | 11.5% | 37.69 | ₹12119.00 | ₹11736.93 | 1 |
 | 13 | **OIL** | **65.0** | **WATCH** | 93.0 | 81.0 | 30.0 | 50.0 | -3.4% | 7.68 | 15.8% | 58.79 | ₹431.50 | ₹418.13 | 34 |
-| 14 | **BHARTIARTL** | **62.4** | **WATCH** | 88.0 | 47.0 | 57.0 | 50.0 | -0.1% | 39.43 | 21.4% | 100.02 | ₹2002.40 | ₹1939.27 | 7 |
+| 14 | **BHARTIARTL** | **62.4** | **WATCH** | 88.0 | 47.0 | 57.0 | 50.0 | -0.1% | 39.90 | 21.4% | 100.02 | ₹2002.40 | ₹1939.27 | 7 |
 | 15 | **MARUTI** | **61.3** | **AVOID** | 69.0 | 61.0 | 67.0 | 50.0 | -7.2% | 31.73 | 12.9% | 0.08 | ₹13576.00 | ₹13135.54 | 1 |
 | 16 | **ONGC** | **58.4** | **AVOID** | 85.0 | 81.0 | 25.0 | 50.0 | -18.2% | 5.52 | 12.1% | 42.22 | ₹217.00 | ₹212.22 | 69 |
-| 17 | **NTPC** | **56.8** | **AVOID** | 76.0 | 69.0 | 40.0 | 50.0 | -16.1% | 10.73 | 14.5% | 126.00 | ₹322.55 | ₹313.31 | 46 |
-| 18 | **INFY** | **56.3** | **AVOID** | 79.0 | 75.0 | 25.0 | 50.0 | -11.9% | 14.55 | 29.9% | 8.57 | ₹1098.90 | ₹1048.44 | 13 |
-| 19 | **RELIANCE** | **55.2** | **AVOID** | 77.0 | 74.0 | 25.0 | 50.0 | -13.3% | 20.57 | 8.8% | 44.33 | ₹1246.00 | ₹1206.54 | 12 |
+| 17 | **NTPC** | **56.8** | **AVOID** | 76.0 | 69.0 | 40.0 | 50.0 | -16.1% | 10.82 | 14.5% | 126.00 | ₹322.55 | ₹313.31 | 46 |
+| 18 | **INFY** | **56.3** | **AVOID** | 79.0 | 75.0 | 25.0 | 50.0 | -11.9% | 14.63 | 29.9% | 8.57 | ₹1098.90 | ₹1048.44 | 13 |
+| 19 | **RELIANCE** | **55.2** | **AVOID** | 77.0 | 74.0 | 25.0 | 50.0 | -13.3% | 20.53 | 8.8% | 44.33 | ₹1246.00 | ₹1206.54 | 12 |
 | 20 | **IRB** | **53.4** | **AVOID** | 73.0 | 81.0 | 25.0 | 50.0 | -31.2% | 17.92 | 5.2% | 93.92 | ₹16.13 | ₹15.54 | 929 |
 
 ## 📈 Investment score cards
