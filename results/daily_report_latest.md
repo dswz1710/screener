@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 23 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-23T10:12:22.679472+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-23T10:57:29.266004+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,9 +16,9 @@ Nifty **25526.00** · Change **-0.14%** · RSI **52.0** · EMA20 **25600.22** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.42 | -5.84% | Oil/inflation risk |
+| Brent crude | 88.60 | -5.64% | Oil/inflation risk |
 | USD/INR | 92.85 | 0.51% | Rupee pressure |
-| India VIX | 13.03 | -4.31% | Volatility gauge |
+| India VIX | 13.07 | -4.02% | Volatility gauge |
 | Nifty Bank | 62990.50 | 0.13% | Banking breadth |
 | S&P 500 | 7349.16 | 0.66% | Global risk cue |
 | Nasdaq | 25017.28 | 0.52% | Global tech cue |
@@ -76,7 +76,7 @@ Nifty **25526.00** · Change **-0.14%** · RSI **52.0** · EMA20 **25600.22** ·
 | 5 | **AXISBANK** | **75.2** | **ACCUMULATE** | 81.0 | 81.0 | 85.0 | 50.0 | -3.2% | 14.87 | 13.9% | — | ₹1401.10 | ₹1357.66 | 10 |
 | 6 | **TCS** | **73.7** | **ACCUMULATE** | 95.0 | 67.0 | 65.0 | 50.0 | 11.2% | 17.52 | 45.6% | 9.83 | ₹2500.00 | ₹2394.16 | 6 |
 | 7 | **SBIN** | **70.3** | **WATCH** | 76.0 | 81.0 | 70.0 | 50.0 | -1.4% | 11.14 | 14.7% | — | ₹1091.80 | ₹1056.12 | 13 |
-| 8 | **SUNPHARMA** | **69.4** | **WATCH** | 77.0 | 45.0 | 96.0 | 42.0 | 9.3% | 47.13 | 13.1% | 3.62 | ₹2154.00 | ₹2084.46 | 6 |
+| 8 | **SUNPHARMA** | **69.4** | **WATCH** | 77.0 | 45.0 | 96.0 | 42.0 | 9.3% | 47.35 | 13.1% | 3.62 | ₹2154.00 | ₹2084.46 | 6 |
 | 9 | **LT** | **69.2** | **WATCH** | 78.0 | 55.0 | 95.0 | 42.0 | -4.3% | 33.01 | 17.9% | 105.29 | ₹4285.40 | ₹4178.84 | 3 |
 | 10 | **BAJFINANCE** | **69.1** | **WATCH** | 69.0 | 55.0 | 100.0 | 35.0 | 6.0% | 31.25 | 19.0% | 342.42 | ₹1087.00 | ₹1042.84 | 13 |
 | 11 | **ITC** | **68.3** | **WATCH** | 79.0 | 68.0 | 72.0 | 50.0 | -2.0% | 20.13 | 26.8% | 0.68 | ₹303.90 | ₹295.36 | 49 |
@@ -201,13 +201,7 @@ Nifty **25526.00** · Change **-0.14%** · RSI **52.0** · EMA20 **25600.22** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25465.2 → 25526.0
-- RSI: 50.5 → 52.0
-- TCS: WAIT → BUY WATCH
-- HAL: BUY-ON-DIPS → BUY WATCH
-- AXISBANK: BUY-ON-DIPS → BUY WATCH
-- ITC: BUY WATCH → BUY-ON-DIPS
-- BAJFINANCE: WAIT → BUY-ON-DIPS
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
