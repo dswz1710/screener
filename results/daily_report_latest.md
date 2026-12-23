@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 23 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-23T10:57:29.266004+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-23T11:44:46.281691+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,7 +16,7 @@ Nifty **25526.00** · Change **-0.14%** · RSI **52.0** · EMA20 **25600.22** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.60 | -5.64% | Oil/inflation risk |
+| Brent crude | 88.29 | -5.97% | Oil/inflation risk |
 | USD/INR | 92.85 | 0.51% | Rupee pressure |
 | India VIX | 13.07 | -4.02% | Volatility gauge |
 | Nifty Bank | 62990.50 | 0.13% | Banking breadth |
