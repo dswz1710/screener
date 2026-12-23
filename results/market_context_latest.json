@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T12:34:52.601228+00:00",
+  "generated_at": "2026-12-23T14:27:53.855852+00:00",
   "quotes": {
     "Brent crude": {
-      "value": 88.9000015258789,
-      "change_pct": -5.324813544994456,
+      "value": 88.52999877929688,
+      "change_pct": -5.7188526723314865,
       "asof": "2026-12-23T05:00:00+00:00"
     },
     "USD/INR": {
-      "value": 92.84500122070312,
-      "change_pct": 0.5072695978513231,
+      "value": 92.83499908447266,
+      "change_pct": 0.49644201004959143,
       "asof": "2026-12-23T00:00:00+00:00"
     },
     "India VIX": {
@@ -54,7 +54,5 @@
       "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html"
     }
   ],
-  "notes": [
-    "Rupee weakness is elevated; importers and margin-sensitive sectors may face pressure."
-  ]
+  "notes": []
 }
