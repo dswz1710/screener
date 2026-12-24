@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 24 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-24T10:28:53.210825+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-24T10:57:10.927974+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,19 +16,12 @@ Nifty **25280.40** · Change **-0.96%** · RSI **46.1** · EMA20 **25558.63** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.10 | -2.81% | Oil/inflation risk |
+| Brent crude | 88.27 | -2.63% | Oil/inflation risk |
 | USD/INR | 92.92 | 0.19% | Rupee pressure |
 | India VIX | 12.65 | -3.18% | Volatility gauge |
 | Nifty Bank | 62977.10 | -0.02% | Banking breadth |
 | S&P 500 | 7378.44 | 0.82% | Global risk cue |
 | Nasdaq | 25028.96 | 1.14% | Global tech cue |
-
-### 📰 Fresh market headlines
-
-- **Moneycontrol:** Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher
-- **Moneycontrol:** Sensex, Nifty gain for third day in a row; easing volatility to support bull trend
-- **Moneycontrol:** Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years
-- **Moneycontrol:** Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action
 
 # 🎯 Trading opportunities
 
@@ -197,11 +190,7 @@ Nifty **25280.40** · Change **-0.96%** · RSI **46.1** · EMA20 **25558.63** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25526.0 → 25280.4
-- RSI: 52.0 → 46.1
-- HDFCBANK: BUY-ON-DIPS → BUY WATCH
-- AXISBANK: BUY WATCH → BUY-ON-DIPS
-- SUNPHARMA: BUY WATCH → BUY-ON-DIPS
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
