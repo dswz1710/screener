@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:29:45.407038+00:00",
+  "generated_at": "2026-12-25T14:22:02.610199+00:00",
   "market": {
     "price": 25280.4,
     "change_pct": -0.96,
@@ -288,8 +288,8 @@
         "intraday_score": 100,
         "trigger": 13198.0,
         "stop_loss": 13448.14,
-        "target1": 12697.72,
-        "target2": 12447.58,
+        "target1": 12697.71,
+        "target2": 12447.57,
         "risk_reward": 3.0
       },
       "catalyst": null,
