@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 25 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-25T11:08:01.411976+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-25T11:43:50.288583+00:00
 
 ### Market regime: **RISK-ON**
 
