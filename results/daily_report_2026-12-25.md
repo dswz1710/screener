@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 25 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-25T10:40:42.553674+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-25T11:08:01.411976+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -22,6 +22,13 @@ Nifty **25280.40** · Change **-0.96%** · RSI **46.1** · EMA20 **25558.63** ·
 | Nifty Bank | 62977.10 | -0.02% | Banking breadth |
 | S&P 500 | 7430.93 | 0.71% | Global risk cue |
 | Nasdaq | 25187.15 | 0.63% | Global tech cue |
+
+### 📰 Fresh market headlines
+
+- **Moneycontrol:** Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher
+- **Moneycontrol:** Sensex, Nifty gain for third day in a row; easing volatility to support bull trend
+- **Moneycontrol:** Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years
+- **Moneycontrol:** Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action
 
 # 🎯 Trading opportunities
 
