@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 28 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-28T19:22:28.108973+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-28T20:16:10.257897+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,12 +16,12 @@ Nifty **25280.40** · Change **-0.96%** · RSI **46.1** · EMA20 **25558.63** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 87.92 | -3.17% | Oil/inflation risk |
+| Brent crude | 88.17 | -2.90% | Oil/inflation risk |
 | USD/INR | 93.48 | 0.68% | Rupee pressure |
 | India VIX | 12.66 | -3.14% | Volatility gauge |
 | Nifty Bank | 62977.10 | -0.02% | Banking breadth |
-| S&P 500 | 7416.86 | -0.19% | Global risk cue |
-| Nasdaq | 25069.57 | -0.47% | Global tech cue |
+| S&P 500 | 7419.96 | -0.15% | Global risk cue |
+| Nasdaq | 25087.80 | -0.39% | Global tech cue |
 
 - Rupee weakness is elevated; importers and margin-sensitive sectors may face pressure.
 
@@ -194,11 +194,7 @@ Nifty **25280.40** · Change **-0.96%** · RSI **46.1** · EMA20 **25558.63** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25390.65 → 25280.4
-- RSI: 48.9 → 46.1
-- HDFCBANK: WAIT → BUY-ON-DIPS
-- ICICIBANK: BUY WATCH → BUY-ON-DIPS
-- BAJFINANCE: BUY WATCH → BUY-ON-DIPS
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
