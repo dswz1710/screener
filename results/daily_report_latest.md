@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 29 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-29T11:07:54.318022+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-29T11:43:33.400135+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,7 +16,7 @@ Nifty **25274.85** · Change **-0.46%** · RSI **46.2** · EMA20 **25517.13** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 88.56 | -1.76% | Oil/inflation risk |
+| Brent crude | 88.14 | -2.23% | Oil/inflation risk |
 | USD/INR | 93.57 | 0.79% | Rupee pressure |
 | India VIX | 13.10 | 1.14% | Volatility gauge |
 | Nifty Bank | 62849.75 | -0.86% | Banking breadth |
@@ -198,13 +198,7 @@ Nifty **25274.85** · Change **-0.46%** · RSI **46.2** · EMA20 **25517.13** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25280.4 → 25274.85
-- RSI: 46.1 → 46.2
-- HAL: BUY-ON-DIPS → BUY WATCH
-- AXISBANK: WAIT → BUY WATCH
-- KOTAKBANK: WAIT → BUY WATCH
-- ITC: WAIT → BUY-ON-DIPS
-- TITAN: BUY WATCH → BUY-ON-DIPS
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
