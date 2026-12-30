@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 30 December 2026
 
-**Scan:** OPEN · **Engine timestamp:** 2026-12-30T10:50:34.365805+00:00
+**Scan:** OPEN · **Engine timestamp:** 2026-12-30T11:17:38.248484+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -16,19 +16,12 @@ Nifty **25078.65** · Change **-0.78%** · RSI **41.9** · EMA20 **25475.37** ·
 
 | Indicator | Latest | Change | Analyst read |
 |---|---:|---:|---|
-| Brent crude | 85.59 | -4.23% | Oil/inflation risk |
+| Brent crude | 85.27 | -4.59% | Oil/inflation risk |
 | USD/INR | 93.68 | 0.19% | Rupee pressure |
 | India VIX | 13.39 | 2.19% | Volatility gauge |
 | Nifty Bank | 62653.45 | -0.31% | Banking breadth |
 | S&P 500 | 7393.40 | -0.34% | Global risk cue |
 | Nasdaq | 24936.33 | -0.61% | Global tech cue |
-
-### 📰 Fresh market headlines
-
-- **Moneycontrol:** Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher
-- **Moneycontrol:** Sensex, Nifty gain for third day in a row; easing volatility to support bull trend
-- **Moneycontrol:** Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years
-- **Moneycontrol:** Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action
 
 # 🎯 Trading opportunities
 
@@ -78,13 +71,13 @@ Nifty **25078.65** · Change **-0.78%** · RSI **41.9** · EMA20 **25475.37** ·
 | 9 | **TCS** | **67.0** | **WATCH** | 95.0 | 67.0 | 38.0 | 50.0 | 11.2% | 17.05 | 45.6% | 9.83 | ₹2432.40 | ₹2339.79 | 6 |
 | 10 | **SBIN** | **67.0** | **WATCH** | 76.0 | 81.0 | 57.0 | 50.0 | -1.3% | 10.94 | 14.7% | — | ₹1071.70 | ₹1036.43 | 13 |
 | 11 | **ULTRACEMCO** | **65.5** | **WATCH** | 80.0 | 55.0 | 70.0 | 50.0 | 1.1% | 40.56 | 11.5% | 37.69 | ₹11995.00 | ₹11632.75 | 1 |
-| 12 | **OIL** | **65.4** | **WATCH** | 93.0 | 81.0 | 30.0 | 50.0 | -1.1% | 7.61 | 15.8% | 58.79 | ₹427.80 | ₹414.39 | 35 |
+| 12 | **OIL** | **65.4** | **WATCH** | 93.0 | 81.0 | 30.0 | 50.0 | -1.1% | 7.54 | 15.8% | 58.79 | ₹427.80 | ₹414.39 | 35 |
 | 13 | **TITAN** | **64.6** | **WATCH** | 68.0 | 37.0 | 100.0 | 35.0 | 7.4% | 60.52 | 45.3% | 218.56 | ₹4795.20 | ₹4651.34 | 3 |
 | 14 | **BHARTIARTL** | **62.7** | **WATCH** | 88.0 | 47.0 | 57.0 | 50.0 | 1.6% | 38.53 | 21.4% | 100.02 | ₹1957.00 | ₹1898.44 | 7 |
 | 15 | **INFY** | **60.0** | **AVOID** | 79.0 | 75.0 | 30.0 | 50.0 | 0.2% | 14.49 | 29.9% | 8.57 | ₹1088.00 | ₹1047.47 | 13 |
 | 16 | **ONGC** | **59.8** | **AVOID** | 85.0 | 81.0 | 25.0 | 50.0 | -10.9% | 5.58 | 12.1% | 42.22 | ₹219.55 | ₹214.90 | 68 |
-| 17 | **ITC** | **59.2** | **AVOID** | 79.0 | 75.0 | 30.0 | 50.0 | -3.9% | 19.41 | 26.8% | 0.68 | ₹293.10 | ₹283.77 | 51 |
-| 18 | **RELIANCE** | **55.7** | **AVOID** | 77.0 | 74.0 | 25.0 | 50.0 | -10.9% | 20.12 | 8.8% | 44.33 | ₹1220.70 | ₹1187.01 | 12 |
+| 17 | **ITC** | **59.2** | **AVOID** | 79.0 | 75.0 | 30.0 | 50.0 | -3.9% | 19.62 | 26.8% | 0.68 | ₹293.10 | ₹283.77 | 51 |
+| 18 | **RELIANCE** | **55.7** | **AVOID** | 77.0 | 74.0 | 25.0 | 50.0 | -10.9% | 20.15 | 8.8% | 44.33 | ₹1220.70 | ₹1187.01 | 12 |
 | 19 | **MARUTI** | **53.6** | **AVOID** | 69.0 | 74.0 | 25.0 | 50.0 | -9.3% | 29.92 | 12.9% | 0.08 | ₹12802.00 | ₹12365.40 | 1 |
 | 20 | **IRB** | **53.4** | **AVOID** | 73.0 | 81.0 | 25.0 | 50.0 | -38.3% | 16.13 | 5.2% | 93.92 | ₹14.36 | ₹13.65 | 1044 |
 
@@ -197,12 +190,7 @@ Nifty **25078.65** · Change **-0.78%** · RSI **41.9** · EMA20 **25475.37** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25274.85 → 25078.65
-- RSI: 46.2 → 41.9
-- TITAN: BUY-ON-DIPS → BUY WATCH
-- BAJFINANCE: BUY-ON-DIPS → BUY WATCH
-- LT: WAIT → BUY WATCH
-- HDFCBANK: BUY-ON-DIPS → BUY WATCH
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
