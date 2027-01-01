@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 1 January 2027
 
-**Scan:** OPEN · **Engine timestamp:** 2027-01-01T11:12:32.096183+00:00
+**Scan:** OPEN · **Engine timestamp:** 2027-01-01T11:52:56.180358+00:00
 
 ### Market regime: **RISK-ON**
 
@@ -199,14 +199,7 @@ Nifty **25275.50** · Change **-0.14%** · RSI **47.2** · EMA20 **25442.08** ·
 *IPO subscription measures demand, not quality. GMP is unofficial; verify the RHP and official exchange disclosures.*
 
 # 🧠 What changed today?
-- Nifty: 25309.9 → 25275.5
-- RSI: 48.0 → 47.2
-- LT: BUY-ON-DIPS → BUY WATCH
-- ICICIBANK: BUY-ON-DIPS → BUY WATCH
-- ITC: WAIT → BUY-ON-DIPS
-- TITAN: WAIT → BUY-ON-DIPS
-- BHARTIARTL: BUY WATCH → BUY-ON-DIPS
-- KOTAKBANK: BUY WATCH → BUY-ON-DIPS
+- No major rule-based changes detected.
 
 # 🏆 Today's final call
 
