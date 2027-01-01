@@ -1,6 +1,6 @@
 ## 🇮🇳 Market Pulse — 1 January 2027
 
-**Scan:** OPEN · **Engine timestamp:** 2027-01-01T16:53:16.126141+00:00
+**Scan:** OPEN · **Engine timestamp:** 2027-01-01T17:40:07.743516+00:00
 
 ### Market regime: **RISK-ON**
 
